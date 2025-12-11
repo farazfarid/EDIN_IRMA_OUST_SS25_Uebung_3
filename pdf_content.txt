@@ -1,0 +1,122 @@
+--- START OF PDF 3 TEXT ---
+Operative Unternehmenssteuerung SS 2025 Übung 3: Kosten- & Erlösrechnung (Teil 3) Seite 1 von 4 
+Operative Unternehmenssteuerung – SS 2025 
+Übung 3: Ausgewählte Methoden und Systemvarianten der Kosten- und Erlösrechnung 
+(Teil 3) 
+Aufgabe 5: Activity-Based Costing 
+Ein Unternehmen plant die Durchführung einer prozessorientierten Kostenrechnung und will dazu 
+das Activity-Based Costing nutzen. Die im Unternehmen  im betrachteten Monat anfallen den Pro-
+zesse inkl. ihrer Bezugsgrößen wurden bereits bestimmt, die Zuordnung zu einer Hierarchieebene 
+wurde ebenfalls schon getroffen. Die Informationen sind in nachfolgender Tabelle zusammenge -
+stellt: 
+Nr. 
+Prozesse Prozessbezugsgröße 
+Prozesskosten 
+(Kostenpool) Hierarchie-
+ebene Bezeichnung Menge Bezeichnung 
+1 
+stückbezogene 
+Prozesse 
+Fertigungsprozess 20.000 Maschinenzeit 
+in Minuten 49.000 
+2 Montageprozess 7.500 Arbeitszeit 
+in Minuten 26.250 
+3 
+losgrößenbe-
+zogene Pro-
+zesse 
+Material beschaffen 600 Anzahl 
+Bestellungen 8.400 
+4 Fertigungsauftrag pla-
+nen 75 Anzahl 
+Fertigungslose 14.250 
+5 Fertigungsauftrag ab-
+wickeln 55 Anzahl 
+Fertigungsaufträge 8.250 
+6 
+produktbezo-
+gene Prozesse 
+konstruktive Änderun-
+gen durchführen 75 Konstruktionszeit 
+in Stunden 5.250 
+7 Grundvarianten ver-
+walten 10 Anzahl 
+Grundvarianten 4.600 
+8 unternehmens-
+bezogene Pro-
+zesse 
+Kunden betreuen 60 Anzahl Kunden 6.000 
+9 Personal betreuen 100 Anzahl Mitarbeiter 8.500 
+a) Bestimmen Sie die Prozesskostensätze für die einzelnen Prozesse unter Nutzung des Activity-
+Based Costing.
+Operative Unternehmenssteuerung SS 2025 Übung 3: Kosten- & Erlösrechnung (Teil 3) Seite 2 von 4 
+b) Das Unternehmen h at einen Auftrag über 50 Stück eines kundenindividuell anzupassenden
+Produktes erhalten. Folgende Informationen stehen Ihnen dazu zusätzlich zur Verfügung:
+− In dem betrachteten Monat wurden insgesamt 600 Stück des Produktes hergestellt.
+− Pro Produkt des Auftrags fallen Materialeinzelkosten i. H. v. 90 € für die beiden benötigten
+Materialarten (Rohstoffe) M1 und M2 an.
+− Pro Produkt des Auftrags werden 15 Minuten Maschinenzeit zur Fertigung benötigt.
+− Pro Produkt des Auftrags werden 5 Minuten Arbeitszeit zur Montage benötigt.
+− Aus der Materialbeschaffung ist bekannt, dass für den Auftrag  4 Bestellungen mit einer
+Losgröße von 25 Materialeinheiten M1 sowie 5 Bestellungen mit einer Losgröße von 10
+Materialeinheiten M2 ausgeführt werden. In jedes Produkt des Auftrags gehen 2 Einheiten
+M1 und 1 Einheit M2 ein.
+− Der Auftrag wird in 5 Fertigungslosen zu je 10 Stück geplant.
+− Der Auftrag wird als 1 kompletter Fertigungsauftrag abgewickelt.
+− Für konstruktive Änderungen fallen in dem betrachteten Monat 10 Stunden Konstruktions-
+zeit für das Produkt an.
+− Für das Produkt sind insgesamt 2 Grundvarianten zu betreuen.
+− Die unternehmensbezogenen Prozesse werden über einen Verrechnungssatz verrechnet
+(Bezugsbasis: die Kosten der Prozesse 1-7).
+Bestimmen Sie die Stückkosten und die gesamten Kosten des Auftrags unter Verwendung der 
+Prozessinformationen mit Activity-Based Costing. 
+c) Welche zusätzlichen Informationen sind notwendig, um mit den gegebenen Daten eine Pro -
+zesskostenrechnung nach HORVÁTH u. a. durchzuführen und damit den Auftrag zu kalkulieren?
+Operative Unternehmenssteuerung SS 2025 Übung 3: Kosten- & Erlösrechnung (Teil 3) Seite 3 von 4 
+Vorlage zu Aufgabe 5 a): 
+Nr. Prozessbezeich-
+nung 
+Prozessbezugs-
+größenmenge 
+Prozesskosten 
+(Kostenpool) Prozesskostensatz 
+Ebene 1: stückbezogene Prozesse: 
+1 Fertigungsprozess 20.000 49.000 
+2 Montageprozess 7.500 26.250 
+Ebene 2: losgrößenbezogene Prozesse: 
+3 Material beschaffen 60 8.400 
+4 Fertigungsauftrag 
+planen 75 14.250 
+5 Fertigungsauftrag 
+abwickeln 55 8.250 
+Ebene 3: produktbezogene Prozesse: 
+6 konstruktive Ände-
+rungen durchführen 75 5.250 
+7 Grundvarianten ver-
+walten 10 4.600 
+Ebene 4: unternehmensbezogene Prozesse: 
+8 Kunden betreuen 60 6.000 
+9 Personal betreuen 100 8.500 
+Operative Unternehmenssteuerung SS 2025 Übung 3: Kosten- & Erlösrechnung (Teil 3) Seite 4 von 4 
+Vorlage zu Aufgabe 5 b): 
+pro Stück (€/ME) Gesamtauftrag (€) 
+MEK 
+Kosten stückbezogener Prozesse 
+(1) Fertigung
+(2) Montage
+Kosten losgrößenbezogener Prozesse 
+(3) Material beschaffen
+(4) Fertigungsauftrag planen
+(5) Fertigungsauftrag abwickeln
+Kosten produktbezogener Prozesse 
+(6) konstruktive Änderungen
+durchführen
+(7) Grundvarianten verwalten
+Summe bisherige 
+Prozesskosten 
+Kosten unternehmensbezogener Prozesse 
+(8) Kunden betreuen und
+(9) Personal betreuen
+Summe aller Kosten 
+
+--- END OF PDF 3 TEXT ---
